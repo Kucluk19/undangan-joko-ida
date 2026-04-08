@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joko & Ida Wedding</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@200;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="musik.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="controls">
+        <button onclick="toggleMute()" id="btnMute">Mute</button>
+        <button onclick="toggleAutoScroll()" id="btnScroll" class="hidden">Pause</button>
+    </div>
+
+    <section id="cover" class="cover">
+        <div class="cover-inner" data-aos="fade-in">
+            <p class="overline">THE WEDDING OF</p>
+            <h1>Joko & Ida</h1>
+            <div id="countdown" class="countdown-min">
+                <span id="days">00</span> : <span id="hours">00</span> : <span id="mins">00</span> : <span id="secs">00</span>
+            </div>
+            <p class="guest-text">Yth. <span id="guest-name">Tamu Undangan</span></p>
+            <button class="btn-minimal" onclick="bukaUndangan()">Enter</button>
+        </div>
+    </section>
+
+    <div id="main-content" class="hidden">
+        
+        <section class="slide">
+            <div class="content-wrapper" data-aos="fade-up">
+                <p class="quote-text">"And among His signs is this, that He created for you mates from among yourselves..."</p>
+                <p class="surah">— Ar-Rum: 21</p>
+            </div>
+        </section>
+
+        <section class="slide">
+            <div class="mempelai-flex">
+                <div class="person" data-aos="fade-up">
+                    <h2>Joko Sasongko</h2>
+                    <p>Putra Bpk. Resa & Ibu Anis</p>
+                </div>
+                <div class="ampersand" data-aos="zoom-in">&</div>
+                <div class="person" data-aos="fade-up">
+                    <h2>Masadih (Ida)</h2>
+                    <p>Putri Bpk. Rudi & Ibu Rusti</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="slide">
+            <div class="gallery-minimal">
+                <div class="grid-item" data-aos="fade-up" style="background-image: url('https://picsum.photos/800/1000?random=1')"></div>
+                <div class="grid-item" data-aos="fade-up" style="background-image: url('https://picsum.photos/800/1000?random=2')"></div>
+            </div>
+        </section>
+
+        <section class="slide">
+            <div class="gift-box" data-aos="fade-up">
+                <h3>Wedding Gift</h3>
+                <p>Mandiri — 1114448887</p>
+                <p class="name">A/N Joko Sasongko</p>
+                <button onclick="copyNorek()">Copy Number</button>
+            </div>
+        </section>
+
+        <section class="slide">
+            <div class="rsvp-min" data-aos="fade-up">
+                <h3>Kehadiran</h3>
+                <form id="rsvpForm">
+                    <input type="text" id="namaTamu" placeholder="Nama Anda" required>
+                    <select id="statusHadir">
+                        <option value="Hadir">Akan Hadir</option>
+                        <option value="Absen">Berhalangan</option>
+                    </select>
+                    <textarea id="pesanTamu" placeholder="Ucapan Anda"></textarea>
+                    <button type="button" onclick="kirimRSVP()">Confirm</button>
+                </form>
+                <div id="listUcapan" class="minimal-list"></div>
+            </div>
+        </section>
+
+        <footer>
+            <p>J&I — 17.08.27</p>
+        </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
